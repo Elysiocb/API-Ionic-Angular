@@ -1,0 +1,71 @@
+/* Estilo do Banner de Entrada */
+.hero-section {
+  background: linear-gradient(135deg, var(--ion-color-success), var(--ion-color-success-shade));
+  color: white;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  .logo-icon {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  h1 {
+    font-weight: 800;
+    font-size: 2.2rem;
+    margin: 0 0 0.5rem 0;
+    letter-spacing: -0.5px;
+  }
+
+  p {
+    font-size: 1.05rem;
+    opacity: 0.9;
+    margin: 0;
+  }
+}
+
+/* Estilo do Cartão de "Sobre" */
+.about-card {
+  margin: 0 0 1.5rem 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+
+  ion-card-title {
+    color: var(--ion-color-success-shade);
+    font-weight: bold;
+  }
+}
+
+/* Título das Seções */
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ion-color-dark);
+  margin-left: 0.5rem;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+}
+
+/* Ajustes da lista de diferenciais */
+ion-item {
+  --background: transparent;
+  margin-bottom: 0.5rem;
+  
+  ion-icon {
+    font-size: 1.8rem;
+  }
+  
+  h3 {
+    font-weight: 600;
+    color: var(--ion-color-dark);
+  }
+
+  p {
+    color: var(--ion-color-medium);
+  }
+}

@@ -1,17 +1,35 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Tab 2
-    </ion-title>
+  <ion-toolbar color="success">
+    <ion-title>Estoque</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Tab 2</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content [fullscreen]="true" class="ion-padding">
+  
+  <div *ngIf="listaFrutas.length === 0" class="loading-container">
+    <ion-spinner name="crescent" color="success"></ion-spinner>
+    <p>Sincronizando com a API...</p>
+  </div>
 
-  <app-explore-container name="Tab 2 page"></app-explore-container>
+  <ion-list *ngIf="listaFrutas.length > 0" lines="full">
+    <ion-item *ngFor="let fruta of listaFrutas">
+      
+      <ion-avatar slot="start" class="fruit-avatar">
+        <span class="initial">{{ fruta.nome.charAt(0) }}</span>
+      </ion-avatar>
+
+      <ion-label>
+        <h2><strong>{{ fruta.nome }}</strong></h2>
+        <p class="price-text">{{ fruta.preco | currency:'BRL' }}</p>
+      </ion-label>
+
+      <div slot="end">
+        <ion-chip [color]="fruta.estoque < 50 ? 'danger' : (fruta.estoque < 100 ? 'warning' : 'success')">
+          <ion-label>Qtd: {{ fruta.estoque }}</ion-label>
+        </ion-chip>
+      </div>
+
+    </ion-item>
+  </ion-list>
+
 </ion-content>
